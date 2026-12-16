@@ -15,7 +15,8 @@ only; the USA disc's European frontend music playlist is still available with
 To build:
 
 - .NET 10 SDK (the port targets `net10.0`)
-- `RecompOne` initialized as a submodule next to this folder (`../RecompOne`):
+- `RecompOne` initialized as a submodule next to this folder (`../RecompOne`),
+  tracking the `courier-crisis` branch of `salmon85/RecompOne`:
   `git submodule update --init --recursive` from the repository root
 
 To play a release: your own copy of `Courier Crisis (USA)` as `.bin`, `.cue` or

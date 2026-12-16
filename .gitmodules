@@ -1,3 +1,4 @@
 [submodule "RecompOne"]
 	path = RecompOne
 	url = https://github.com/salmon85/RecompOne.git
+	branch = courier-crisis

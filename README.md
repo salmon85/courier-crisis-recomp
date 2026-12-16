@@ -11,7 +11,8 @@ recompiler.
 - `CourierCrisis.Shared/` — disc path/validation and per-user data-dir helpers
   shared by the game and launcher.
 - `RecompOne/` — the recompiler/runtime, included as a git submodule
-  ([salmon85/RecompOne](https://github.com/salmon85/RecompOne)).
+  ([salmon85/RecompOne](https://github.com/salmon85/RecompOne), `courier-crisis`
+  branch).
 
 ## Play a release
 
@@ -49,6 +50,8 @@ Requires the .NET 10 SDK and the submodule:
 git clone --recursive https://github.com/salmon85/courier-crisis-recomp.git
 # or, in an existing clone:
 git submodule update --init --recursive
+# to pull the latest courier-crisis branch commit:
+git submodule update --remote RecompOne
 
 dotnet publish CourierCrisisPort/CourierCrisis.csproj -c Release -r linux-x64 --self-contained true -o publish/linux-x64
 dotnet publish CourierCrisisLauncher/CourierCrisisLauncher.csproj -c Release -r linux-x64 --self-contained true -o publish/linux-x64
