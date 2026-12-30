@@ -1,0 +1,22 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Courier Crisis",
+  "wikidata": "Q65084777",
+  "system": "PS1",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-00442",
+    "sha1": "128d0808e4ec8b8f84881bda2ea880ee4cfcd89b",
+    "crc32": "4996ad1d",
+    "size": 377717088
+  },
+  "status": "released",
+  "targets": ["Windows", "Linux"],
+  "toolchain": "RecompOne",
+  "approach": "Static recompilation of the PS1 executables to C#, with a custom OpenGL renderer",
+  "maintainers": [
+    { "name": "salmon85", "link": "https://github.com/salmon85/courier-crisis-recomp" }
+  ],
+  "notes": "USA disc only (SLUS-00442); no BIOS needed. Supports .bin, .cue and .chd images. The --EU option selects the European frontend music playlist from the USA disc. European disc support is archived on the eu-support-archive branch. No known issues on the USA disc."
+}
