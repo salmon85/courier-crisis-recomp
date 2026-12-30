@@ -14,9 +14,9 @@
   "status": "released",
   "targets": ["Windows", "Linux"],
   "toolchain": "RecompOne",
-  "approach": "Static recompilation of the PS1 executables to C#, with a custom OpenGL renderer",
+  "approach": "Static recompilation of the PS1 executables to C#, using RecompOne and its OpenGL backend",
   "maintainers": [
-    { "name": "salmon85", "link": "https://github.com/salmon85/courier-crisis-recomp" }
+    { "name": "salmon85", "link": "https://github.com/salmon85" }
   ],
   "notes": "USA disc only (SLUS-00442); no BIOS needed. Supports .bin, .cue and .chd images. The --EU option selects the European frontend music playlist from the USA disc. European disc support is archived on the eu-support-archive branch. No known issues on the USA disc."
 }
